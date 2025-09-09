@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Authentication System</title>
+  <link rel="stylesheet" href="pull.css">
+</head>
+<body>
+  <div class="container">
+    <h2>User Authentication System</h2>
+
+    <!-- Login Box -->
+    <div id="loginBox" class="form-box">
+      <h3>Login</h3>
+      <input type="text" id="loginUser" placeholder="Username" required>
+      <input type="password" id="loginPass" placeholder="Password" required>
+      <button onclick="login()">Login</button>
+      <p>Don’t have an account? <a href="#" onclick="showRegister()">Register</a></p>
+    </div>
+
+    <!-- Register Box -->
+    <div id="registerBox" class="form-box hidden">
+      <h3>Register</h3>
+      <input type="text" id="regUser" placeholder="Choose Username" required>
+      <input type="password" id="regPass" placeholder="Choose Password" required>
+      <button onclick="register()">Register</button>
+      <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+
+    <!-- Welcome Page -->
+    <div id="welcomeBox" class="form-box hidden">
+      <h3>Welcome 🎉</h3>
+      <p id="welcomeMsg"></p>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+  <script src="go.js"></script>
+</body>
+</html>
